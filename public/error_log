@@ -1,0 +1,5 @@
+[12-Jun-2026 22:29:37 Asia/Jakarta] PHP Warning:  require(/home/rplr9113/public_html/projects/anisa/Restoran/../vendor/autoload.php): Failed to open stream: No such file or directory in /home/rplr9113/public_html/projects/anisa/Restoran/index.php on line 14
+[12-Jun-2026 22:29:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/rplr9113/public_html/projects/anisa/Restoran/../vendor/autoload.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/rplr9113/public_html/projects/anisa/Restoran/index.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/rplr9113/public_html/projects/anisa/Restoran/index.php on line 14
